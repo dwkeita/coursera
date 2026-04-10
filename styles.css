@@ -1,0 +1,124 @@
+/* ===========================
+   Food, LLC — Custom Styles
+   =========================== */
+
+/* ---------- Typography ---------- */
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #faf8f5;
+  color: #2c2c2c;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background-color: #1a1a1a;
+  border: none;
+  border-radius: 0;
+  margin-bottom: 0;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: #f5c842 !important;
+  letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+  color: #fff !important;
+}
+
+/* Mobile toggle button */
+.navbar-toggle {
+  border-color: #f5c842;
+  margin-top: 10px;
+}
+
+.navbar-toggle .icon-bar {
+  background-color: #f5c842;
+}
+
+.navbar-toggle:hover,
+.navbar-toggle:focus {
+  background-color: transparent;
+}
+
+/* ---------- Mobile Dropdown Menu ---------- */
+#mobile-menu {
+  background-color: #2e2e2e;
+  width: 100%;
+}
+
+#mobile-menu ul.nav li a {
+  color: #f5f5f5;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 14px 20px;
+  border-bottom: 1px solid #444;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+#mobile-menu ul.nav li a:hover {
+  background-color: #f5c842;
+  color: #1a1a1a;
+}
+
+/* ---------- Page Heading ---------- */
+.page-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: #1a1a1a;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.page-heading::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background-color: #f5c842;
+  margin: 12px auto 0;
+}
+
+/* ---------- Main Content Section ---------- */
+.main-section {
+  background-color: #ffffff;
+  border: 1px solid #e0dbd3;
+  border-radius: 4px;
+  padding: 40px 50px;
+  margin-bottom: 40px;
+  min-height: 1000px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  font-size: 16px;
+  line-height: 1.9;
+  color: #3a3a3a;
+}
+
+.main-section p {
+  margin-bottom: 20px;
+}
+
+/* ---------- Responsive Tweaks ---------- */
+@media (max-width: 767px) {
+  /* xs — mobile */
+  .page-heading {
+    font-size: 30px;
+    margin-top: 24px;
+  }
+
+  .main-section {
+    padding: 24px 20px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* sm — tablet */
+  .page-heading {
+    font-size: 36px;
+  }
+}
